@@ -1,0 +1,18 @@
+[2025-10-10T02:45:46.613+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-10T02:45:46.671+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: taskflow_names_example.push_first_name manual__2025-10-10T02:45:06.533424+00:00 [queued]>
+[2025-10-10T02:45:46.686+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: taskflow_names_example.push_first_name manual__2025-10-10T02:45:06.533424+00:00 [queued]>
+[2025-10-10T02:45:46.687+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-10-10T02:45:46.721+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): push_first_name> on 2025-10-10 02:45:06.533424+00:00
+[2025-10-10T02:45:46.735+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'taskflow_names_example', 'push_first_name', 'manual__2025-10-10T02:45:06.533424+00:00', '--job-id', '45', '--raw', '--subdir', 'DAGS_FOLDER/dag_with_taskflow_api.py', '--cfg-path', '/tmp/tmptphc35d2']
+[2025-10-10T02:45:46.739+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=588) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-10T02:45:46.747+0000] {standard_task_runner.py:91} INFO - Job 45: Subtask push_first_name
+[2025-10-10T02:45:46.747+0000] {standard_task_runner.py:63} INFO - Started process 589 to run task
+[2025-10-10T02:45:46.857+0000] {task_command.py:426} INFO - Running <TaskInstance: taskflow_names_example.push_first_name manual__2025-10-10T02:45:06.533424+00:00 [running]> on host 45c7ac6e8bcf
+[2025-10-10T02:45:47.157+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='taskflow_names_example' AIRFLOW_CTX_TASK_ID='push_first_name' AIRFLOW_CTX_EXECUTION_DATE='2025-10-10T02:45:06.533424+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-10T02:45:06.533424+00:00'
+[2025-10-10T02:45:47.169+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-10T02:45:47.173+0000] {python.py:237} INFO - Done. Returned value was: Alex
+[2025-10-10T02:45:47.175+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-10T02:45:47.263+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=taskflow_names_example, task_id=push_first_name, run_id=manual__2025-10-10T02:45:06.533424+00:00, execution_date=20251010T024506, start_date=20251010T024546, end_date=20251010T024547
+[2025-10-10T02:45:47.371+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-10-10T02:45:47.437+0000] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-10T02:45:47.447+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

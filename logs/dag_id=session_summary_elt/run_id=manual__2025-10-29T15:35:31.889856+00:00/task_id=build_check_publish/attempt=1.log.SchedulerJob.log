@@ -1,0 +1,1 @@
+[2025-10-29T15:34:07.391+0000] {scheduler_job_runner.py:769} ERROR - Executor reports task instance <TaskInstance: session_summary_elt.build_check_publish manual__2025-10-29T15:35:31.889856+00:00 [queued]> finished (success) although the task says it's queued. (Info: None) Was the task killed externally?

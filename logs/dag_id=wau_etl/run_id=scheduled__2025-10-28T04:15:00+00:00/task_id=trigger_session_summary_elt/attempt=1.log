@@ -1,0 +1,17 @@
+[2025-10-29T15:33:35.758+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-29T15:33:35.790+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: wau_etl.trigger_session_summary_elt scheduled__2025-10-28T04:15:00+00:00 [queued]>
+[2025-10-29T15:33:35.799+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: wau_etl.trigger_session_summary_elt scheduled__2025-10-28T04:15:00+00:00 [queued]>
+[2025-10-29T15:33:35.800+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-10-29T15:33:35.825+0000] {taskinstance.py:2330} INFO - Executing <Task(TriggerDagRunOperator): trigger_session_summary_elt> on 2025-10-28 04:15:00+00:00
+[2025-10-29T15:33:35.838+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61 DeprecationWarning: This process (pid=9748) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-29T15:33:35.841+0000] {standard_task_runner.py:63} INFO - Started process 9751 to run task
+[2025-10-29T15:33:35.840+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'wau_etl', 'trigger_session_summary_elt', 'scheduled__2025-10-28T04:15:00+00:00', '--job-id', '143', '--raw', '--subdir', 'DAGS_FOLDER/WAU.py', '--cfg-path', '/tmp/tmp2gx_cv5v']
+[2025-10-29T15:33:35.845+0000] {standard_task_runner.py:91} INFO - Job 143: Subtask trigger_session_summary_elt
+[2025-10-29T15:33:35.942+0000] {task_command.py:426} INFO - Running <TaskInstance: wau_etl.trigger_session_summary_elt scheduled__2025-10-28T04:15:00+00:00 [running]> on host 45c7ac6e8bcf
+[2025-10-29T15:35:31.886+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='wau_etl' AIRFLOW_CTX_TASK_ID='trigger_session_summary_elt' AIRFLOW_CTX_EXECUTION_DATE='2025-10-28T04:15:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-28T04:15:00+00:00'
+[2025-10-29T15:35:31.888+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-29T15:33:36.209+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-29T15:33:36.229+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=wau_etl, task_id=trigger_session_summary_elt, run_id=scheduled__2025-10-28T04:15:00+00:00, execution_date=20251028T041500, start_date=20251029T153335, end_date=20251029T153336
+[2025-10-29T15:33:36.301+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-10-29T15:33:36.324+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-29T15:33:36.329+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

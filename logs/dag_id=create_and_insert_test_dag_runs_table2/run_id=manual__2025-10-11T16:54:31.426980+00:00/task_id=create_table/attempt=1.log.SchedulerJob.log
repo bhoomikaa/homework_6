@@ -1,0 +1,1 @@
+[2025-10-11T16:53:20.350+0000] {scheduler_job_runner.py:769} ERROR - Executor reports task instance <TaskInstance: create_and_insert_test_dag_runs_table2.create_table manual__2025-10-11T16:54:31.426980+00:00 [queued]> finished (success) although the task says it's queued. (Info: None) Was the task killed externally?
